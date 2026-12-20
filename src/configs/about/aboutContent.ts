@@ -29,9 +29,9 @@ export interface AboutContent {
 
 export const aboutContent: AboutContent = {
   description: `
-    Detail-oriented Frontend Developer specialized in building scalable, pixel-perfect interfaces using Next.js, TypeScript, and React. I have a proven track record of delivering 10+ web projects and completing over 60+ development tasks across multiple production environments.
+    Frontend Engineer focused on building maintainable, responsive web applications with Next.js, React, and TypeScript. Experienced in feature-based component architecture, REST API integration, and translating Figma designs into predictable UI states across multi-role dashboards and POS systems.
 
-    Experienced in working within Agile workflows, collaborating closely with designers, backend engineers, and QA teams to translate complex high-fidelity Figma designs into clean, modular, and maintainable code that prioritizes user experience and performance.
+    Adaptable across stacks—from Laravel Blade and SASS to modern React/Next.js and Vue ecosystems—and comfortable collaborating with backend and QA teams to ship clean, production-ready interfaces.
   `,
   skills: [
     { name: "HTML", icon: "/assets/images/svg/tech/html.svg" },
@@ -51,25 +51,25 @@ export const aboutContent: AboutContent = {
       date: "May 2025 – Dec 2025",
       desc: [
         {
-          content: `End-to-End UI Development: Delivered 5+ web projects and executed 30+ frontend tasks, successfully translating complex Figma designs into responsive, high-performance landing pages and multi-role dashboards using Next.js and TypeScript.`,
+          content: `UI Architecture & State Management: Architected modular, reusable component systems and separated feature-based logic from routing layers using Next.js and TypeScript across multi-role dashboards and landing pages.`,
         },
         {
-          content: `Scalable Component Architecture: Engineered highly reusable and modular UI components for a complex wholesale Point-of-Sale (POS) system, significantly improving code maintainability.`,
+          content: `Core Product & POS Development: Built and maintained data-dense interfaces for a wholesale Point-of-Sale (POS) system, focusing on responsive layouts, predictable UI states, and clean rendering across viewports.`,
         },
         {
-          content: `Cross-Functional Collaboration: Partnered seamlessly with backend developers and QA teams to ensure accurate API integration and iterate on interfaces based on rigorous testing feedback.`,
+          content: `API Integration & Cross-Functional Delivery: Collaborated with backend developers and QA to integrate REST APIs, handle edge cases (loading, empty, and error states), debug layout/runtime issues, and ship iterative UI fixes.`,
         },
       ],
     },
     {
       name: "ORDOAPPS, Surabaya | Frontend Developer Intern",
-      date: "Jul 2024 – Nov 2024",
+      date: "Jul 2024 - Nov 2024",
       desc: [
         {
-          content: `Production-Ready UI Implementation: Translated Figma designs into production-ready Laravel Blade templates for 8+ projects, completing 22+ development tasks including UI components, layout updates, and bug fixes.`,
+          content: `Production UI Implementation: Translated Figma designs into maintainable Laravel Blade templates and UI components for client projects, handling layout refinements and bug fixes.`,
         },
         {
-          content: `Debugging & Optimization: Collaborated with senior developers to identify and resolve UI issues, refined components, and ensured consistent usability based on QA feedback.`,
+          content: `Debugging & Quality Iteration: Partnered with senior developers and QA to resolve UI regressions, standardize component behavior, and improve usability across releases.`,
         },
       ],
     },
@@ -77,23 +77,23 @@ export const aboutContent: AboutContent = {
   educations: [
     {
       name: "SMK Negeri 1 Kediri | Computer and Network Engineering",
-      date: "Jul 2022 – May 2025",
+      date: "Jul 2022 - May 2025",
       desc: [
         {
-          content: `Self-taught expertise in modern frontend technologies including React.js, Next.js, TypeScript, and Tailwind CSS through independent project development.`,
+          content: `Built self-directed frontend projects in React, Next.js, TypeScript, and Tailwind CSS alongside active repository work and live demos.`,
         },
         {
-          content: `Strong foundational knowledge in Computer Networking, including MikroTik configuration, network troubleshooting, and hardware maintenance.`,
+          content: `Established core networking foundations, including MikroTik configuration, diagnostics, and hardware maintenance.`,
         },
         {
-          content: `Served as Secretary in the Islamic Spiritual Organization (SKI), managing administrative documentation and coordinating organizational activities.`,
+          content: `Served as Secretary in SKI, coordinating documentation and organizational workflows.`,
         },
       ],
     },
   ],
   goals: `
-    I am committed to continuously refining my frontend development skills, with a specific focus on creating smooth and meaningful interface animations using Framer Motion to elevate user experience.
+    Focused on deepening frontend architecture, accessible UX, and purposeful motion with Framer Motion while shipping reliable multi-role interfaces.
 
-    Parallel to this, I am gradually expanding my expertise into backend development, aiming to build a more holistic technical perspective and evolve into an adaptive, solution-oriented Fullstack Developer.
+    In parallel, expanding practical backend and API literacy—plus selective desktop/mobile experimentation—to make stronger end-to-end engineering trade-offs.
   `,
 };

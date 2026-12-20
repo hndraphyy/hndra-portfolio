@@ -1,8 +1,8 @@
 const aboutConfig = {
   heading: "About Me",
-  desc: "Hi, I'm Hendra Aditya Pratama — a Frontend Developer dedicated to building scalable, high-performance, and pixel-perfect web experiences. I specialize in turning complex designs into seamless digital realities using modern technologies like Next.js and TypeScript.",
+  desc: "Hi, I'm Hendra Aditya Pratama — a Frontend Engineer focused on building maintainable, responsive web applications with Next.js, React, and TypeScript. I enjoy turning Figma designs into clean, feature-based architectures and predictable UI states.",
   textCTA:
-    "Interested in collaborating or have a vision to build? I'm ready to bring your ideas to life with a modular, responsive, and user-centric interface.",
+    "Looking for a frontend engineer to collaborate on your next product or freelance project? Let's build something clean, fast, and reliable together.",
 };
 
 export default aboutConfig;

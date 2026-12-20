@@ -36,7 +36,7 @@ export default function HeroSection() {
       <Container className="relative py-2!">
         {/* mobile */}
         <div className="text-white pb-[2rem] md:pb-0 space-y-4 block lg:hidden">
-          <p className="text-end font-light text-gray-400 text-2xl md:text-xl lg:text-4xl">
+          <p className="text-end font-light text-gray-300 text-2xl md:text-xl lg:text-4xl">
             Frontend Engineer
           </p>
 
@@ -68,10 +68,10 @@ export default function HeroSection() {
             </div>
           </div>
 
-          <p className="font-light text-gray-400 text-end ml-auto text-sm sm:text-base md:text-lg lg:text-xl max-w-xs sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl">
-            Hi, I&apos;m Hendra Aditya Pratama. A frontend engineer passionate
-            about crafting responsive and clean user interfaces, based in
-            Kediri, Indonesia.
+          <p className="font-light text-gray-300 text-end ml-auto text-sm sm:text-base md:text-lg lg:text-xl max-w-xs sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl">
+            Hi, I&apos;m Hendra Aditya Pratama. A frontend engineer focused on
+            modular UI architecture, predictable states, and responsive web
+            apps—based in Kediri, Indonesia.
           </p>
         </div>
 
@@ -79,9 +79,9 @@ export default function HeroSection() {
         <div className="text-white pb-[3rem] md:pb-0 space-y-4 hidden lg:block">
           <motion.p
             style={{ y: shapeY, filter, opacity }}
-            className="text-end font-light text-gray-400 text-2xl md:text-xl lg:text-4xl"
+            className="text-end font-light text-gray-300 text-2xl md:text-xl lg:text-4xl"
           >
-            Frontend Developer
+            Frontend Engineer
           </motion.p>
 
           <motion.div
@@ -105,11 +105,11 @@ export default function HeroSection() {
 
           <motion.p
             style={{ y: shapeY, filter, opacity }}
-            className="font-light text-gray-400 text-end ml-auto text-sm sm:text-base md:text-lg lg:text-xl max-w-xs sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl"
+            className="font-light text-gray-300 text-end ml-auto text-sm sm:text-base md:text-lg lg:text-xl max-w-xs sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl"
           >
-            Hi, I&apos;m Hendra Aditya Pratama. A frontend developer passionate
-            about crafting responsive and clean user interfaces, based in
-            Kediri, Indonesia.
+            Hi, I&apos;m Hendra Aditya Pratama. A frontend engineer focused on
+            modular UI architecture, predictable states, and responsive web
+            apps—based in Kediri, Indonesia.
           </motion.p>
         </div>
       </Container>
