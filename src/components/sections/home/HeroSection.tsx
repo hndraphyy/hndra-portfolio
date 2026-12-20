@@ -33,11 +33,11 @@ export default function HeroSection() {
         className="hidden lg:block absolute bottom-[-100px] left-[50px] w-[280px] md:w-[400px] h-[230px] md:h-[220px] bg-green rounded-t-full blur-[90px] opacity-70 pointer-events-none z-0 animate-glow"
       />
 
-      <Container className="relative">
+      <Container className="relative py-2!">
         {/* mobile */}
         <div className="text-white pb-[2rem] md:pb-0 space-y-4 block lg:hidden">
           <p className="text-end font-light text-gray-400 text-2xl md:text-xl lg:text-4xl">
-            Frontend Developer
+            Frontend Engineer
           </p>
 
           <div
@@ -69,7 +69,7 @@ export default function HeroSection() {
           </div>
 
           <p className="font-light text-gray-400 text-end ml-auto text-sm sm:text-base md:text-lg lg:text-xl max-w-xs sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl">
-            Hi, I&apos;m Hendra Aditya Pratama. A frontend developer passionate
+            Hi, I&apos;m Hendra Aditya Pratama. A frontend engineer passionate
             about crafting responsive and clean user interfaces, based in
             Kediri, Indonesia.
           </p>

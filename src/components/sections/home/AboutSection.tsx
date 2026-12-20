@@ -118,7 +118,7 @@ export default function AboutSection() {
           <div className="mt-8 md:mt-0">
             <div className="flex gap-2">
               <a
-                href="/assets/pdf/resume.pdf"
+                href="/assets/pdf/Hendra_Aditya_Pratama_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 download
